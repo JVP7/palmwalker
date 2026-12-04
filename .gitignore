@@ -1,0 +1,11 @@
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.mov
+.venv/
+*.mp4
+*.avi
+*.mkv
+*.webm
+*.m4v

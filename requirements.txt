@@ -1,0 +1,6 @@
+numpy
+opencv-python
+mediapipe
+mujoco
+gymnasium
+pyserial
