@@ -1,6 +1,6 @@
-numpy
-opencv-python
-mediapipe
-mujoco
-gymnasium
-pyserial
+gymnasium==1.4.0
+mediapipe==1.2.3
+mujoco==4.0.1
+numpy==2.5.5
+opencv-python==5.1.0.95
+pyserial==3.5

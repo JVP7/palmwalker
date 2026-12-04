@@ -3,7 +3,7 @@
 A four-legged creature trained with reinforcement learning (PPO, MuJoCo) walks on your palm, tracked live by a webcam with MediaPipe. A haptic glove with 8 LRA motors (DRV2605L drivers behind a PCA9548 I2C mux, ESP32 Feather) buzzes the part of your palm under each footstep.
 
 ## Run
-Requires Python 3.10 or newer and a webcam.
+Requires Python 3.12 or newer and a webcam. Tested on Python 3.13.7 with the package versions pinned in `requirements.txt`.
 
     git clone https://github.com/JVP7/palmwalker.git
     cd palmwalker
